@@ -1,0 +1,197 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Dépannage d'antennes - Intervention rapide - ANTELEC 33">
+  <Header />
+  
+  <main class="mt-20">
+    <!-- Hero section -->
+    <section class="relative h-[400px] overflow-hidden">
+      <img 
+        src="/reparation.webp" 
+        alt="Dépannage antenne"
+        class="w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-900/80 to-slate-900/40"></div>
+      <div class="absolute inset-0 flex items-center">
+        <div class="container mx-auto px-4">
+          <h1 class="text-5xl font-bold text-white mb-4">
+            Dépannage <span class="text-emerald-400">d'Antennes</span>
+          </h1>
+          <p class="text-xl text-gray-200 max-w-2xl">
+            Intervention rapide pour tous vos problèmes de réception TV
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact rapide -->
+    <section class="bg-red-50 border-y-4 border-red-500 py-6">
+      <div class="container mx-auto px-4 text-center">
+        <p class="text-xl font-bold text-red-600">
+          Plus d'image ? Problème de signal ? Nous intervenons rapidement !
+        </p>
+        <a 
+          href="tel:0556869009" 
+          class="inline-block mt-4 bg-red-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-red-700 transition-colors"
+        >
+          Appeler maintenant : 05 56 86 90 09
+        </a>
+      </div>
+    </section>
+
+    <!-- Problèmes courants -->
+    <section class="container mx-auto px-4 py-16">
+      <h2 class="text-3xl font-bold text-center mb-12 text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-cyan-600">
+        Problèmes que nous résolvons
+      </h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-xl shadow-lg border border-slate-200">
+          <div class="text-4xl mb-3">📺</div>
+          <h3 class="text-xl font-bold mb-2">Perte de signal</h3>
+          <ul class="text-slate-600 space-y-1">
+            <li>• Écran noir ou pixellisé</li>
+            <li>• Message "Pas de signal"</li>
+            <li>• Image qui se fige</li>
+            <li>• Son coupé</li>
+          </ul>
+        </div>
+        
+        <div class="bg-white p-6 rounded-xl shadow-lg border border-slate-200">
+          <div class="text-4xl mb-3">🌧️</div>
+          <h3 class="text-xl font-bold mb-2">Problèmes météo</h3>
+          <ul class="text-slate-600 space-y-1">
+            <li>• Antenne désorientée par le vent</li>
+            <li>• Câbles endommagés</li>
+            <li>• Connexions oxydées</li>
+            <li>• Mât tordu ou cassé</li>
+          </ul>
+        </div>
+        
+        <div class="bg-white p-6 rounded-xl shadow-lg border border-slate-200">
+          <div class="text-4xl mb-3">📡</div>
+          <h3 class="text-xl font-bold mb-2">Chaînes manquantes</h3>
+          <ul class="text-slate-600 space-y-1">
+            <li>• Certaines chaînes absentes</li>
+            <li>• Nouvelles chaînes non captées</li>
+            <li>• Qualité dégradée</li>
+            <li>• Réglage nécessaire</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="bg-gradient-to-br from-slate-100 to-slate-200 py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-cyan-600">
+          Notre processus de dépannage
+        </h2>
+        
+        <div class="max-w-4xl mx-auto">
+          <div class="space-y-6">
+            <div class="flex items-start gap-4">
+              <div class="bg-emerald-500 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold shrink-0">1</div>
+              <div>
+                <h3 class="text-xl font-bold mb-1">Diagnostic téléphonique</h3>
+                <p class="text-slate-600">Nous identifions le problème lors de votre appel pour préparer l'intervention</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start gap-4">
+              <div class="bg-emerald-500 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold shrink-0">2</div>
+              <div>
+                <h3 class="text-xl font-bold mb-1">Intervention rapide</h3>
+                <p class="text-slate-600">Un technicien se déplace avec le matériel nécessaire dans les plus brefs délais</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start gap-4">
+              <div class="bg-emerald-500 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold shrink-0">3</div>
+              <div>
+                <h3 class="text-xl font-bold mb-1">Test complet du signal</h3>
+                <p class="text-slate-600">Vérification avec appareil de mesure professionnel de la qualité du signal</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start gap-4">
+              <div class="bg-emerald-500 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold shrink-0">4</div>
+              <div>
+                <h3 class="text-xl font-bold mb-1">Réparation ou remplacement</h3>
+                <p class="text-slate-600">Réorientation, remplacement de pièces défectueuses ou installation neuve si nécessaire</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start gap-4">
+              <div class="bg-emerald-500 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold shrink-0">5</div>
+              <div>
+                <h3 class="text-xl font-bold mb-1">Validation de la réception</h3>
+                <p class="text-slate-600">Test sur tous vos téléviseurs pour garantir une réception parfaite</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tarifs -->
+    <section class="container mx-auto px-4 py-16">
+      <div class="max-w-3xl mx-auto bg-white rounded-xl shadow-xl p-8">
+        <h2 class="text-2xl font-bold mb-6 text-center">Tarifs de dépannage</h2>
+        <div class="space-y-4">
+          <div class="flex justify-between items-center pb-3 border-b">
+            <span class="font-medium">Diagnostic et déplacement</span>
+            <span class="font-bold text-emerald-600">À partir de 50€</span>
+          </div>
+          <div class="flex justify-between items-center pb-3 border-b">
+            <span class="font-medium">Réorientation antenne</span>
+            <span class="font-bold text-emerald-600">80-120€</span>
+          </div>
+          <div class="flex justify-between items-center pb-3 border-b">
+            <span class="font-medium">Remplacement câblage</span>
+            <span class="font-bold text-emerald-600">Sur devis</span>
+          </div>
+          <div class="flex justify-between items-center pb-3 border-b">
+            <span class="font-medium">Installation antenne neuve</span>
+            <span class="font-bold text-emerald-600">À partir de 250€</span>
+          </div>
+        </div>
+        <p class="text-sm text-slate-600 mt-6 text-center">
+          *Tarifs indicatifs, devis gratuit sur place
+        </p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-gradient-to-r from-slate-900 to-slate-800 py-12">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold text-white mb-4">
+          Ne restez pas sans télévision !
+        </h2>
+        <p class="text-gray-300 mb-8 text-lg">
+          Intervention dans la journée • Devis gratuit • Garantie sur les réparations
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a 
+            href="tel:0556869009" 
+            class="bg-emerald-500 text-white px-8 py-3 rounded-lg font-semibold hover:bg-emerald-600 transition-colors"
+          >
+            📞 Appelez : 05 56 86 90 09
+          </a>
+          <a 
+            href="/contact" 
+            class="bg-slate-700 text-white px-8 py-3 rounded-lg font-semibold hover:bg-slate-600 transition-colors"
+          >
+            📧 Contact par email
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

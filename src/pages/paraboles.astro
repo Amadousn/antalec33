@@ -1,0 +1,214 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Paraboles satellites - Installation et réglage - ANTELEC 33">
+  <Header />
+  
+  <main class="mt-20">
+    <!-- Hero section -->
+    <section class="relative h-[400px] overflow-hidden">
+      <img 
+        src="/parabole.webp" 
+        alt="Installation parabole satellite"
+        class="w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-900/80 to-slate-900/40"></div>
+      <div class="absolute inset-0 flex items-center">
+        <div class="container mx-auto px-4">
+          <h1 class="text-5xl font-bold text-white mb-4">
+            Paraboles <span class="text-emerald-400">Satellites</span>
+          </h1>
+          <p class="text-xl text-gray-200 max-w-2xl">
+            Installation professionnelle de paraboles pour réception satellite
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="container mx-auto px-4 py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div>
+          <h2 class="text-3xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-cyan-600">
+            Installation de paraboles
+          </h2>
+          <p class="text-slate-600 mb-6">
+            Expert en installation de systèmes de réception satellite, nous installons et configurons 
+            tous types de paraboles pour une réception optimale des chaînes satellites.
+          </p>
+          
+          <div class="space-y-4">
+            <div class="bg-white p-4 rounded-lg shadow border border-slate-200">
+              <h3 class="font-bold text-lg mb-2 flex items-center">
+                <span class="text-2xl mr-2">🛰️</span>
+                Paraboles individuelles
+              </h3>
+              <p class="text-slate-600">Installation complète pour maison individuelle, tous satellites</p>
+            </div>
+            
+            <div class="bg-white p-4 rounded-lg shadow border border-slate-200">
+              <h3 class="font-bold text-lg mb-2 flex items-center">
+                <span class="text-2xl mr-2">🏢</span>
+                Installations collectives
+              </h3>
+              <p class="text-slate-600">Systèmes multi-satellites pour immeubles et copropriétés</p>
+            </div>
+            
+            <div class="bg-white p-4 rounded-lg shadow border border-slate-200">
+              <h3 class="font-bold text-lg mb-2 flex items-center">
+                <span class="text-2xl mr-2">🔄</span>
+                Paraboles motorisées
+              </h3>
+              <p class="text-slate-600">Installation de systèmes motorisés pour capter plusieurs satellites</p>
+            </div>
+          </div>
+        </div>
+        
+        <div>
+          <img 
+            src="/satelite.webp" 
+            alt="Parabole satellite"
+            class="rounded-xl shadow-xl mb-6 w-full"
+          />
+          <div class="bg-gradient-to-br from-emerald-50 to-cyan-50 p-6 rounded-xl border border-emerald-200">
+            <h3 class="text-xl font-bold mb-3 text-slate-800">Satellites disponibles</h3>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <h4 class="font-semibold text-emerald-600">Astra 19.2°E</h4>
+                <p class="text-sm text-slate-600">CanalSat, TNTSat, chaînes allemandes</p>
+              </div>
+              <div>
+                <h4 class="font-semibold text-emerald-600">Hotbird 13°E</h4>
+                <p class="text-sm text-slate-600">Chaînes italiennes, polonaises, arabes</p>
+              </div>
+              <div>
+                <h4 class="font-semibold text-emerald-600">Eutelsat 5°W</h4>
+                <p class="text-sm text-slate-600">Fransat, chaînes françaises</p>
+              </div>
+              <div>
+                <h4 class="font-semibold text-emerald-600">Autres satellites</h4>
+                <p class="text-sm text-slate-600">Configuration sur demande</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Types d'installations -->
+    <section class="bg-slate-100 py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-cyan-600">
+          Nos prestations satellites
+        </h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <img src="/parabole-2880w.png" alt="Parabole standard" class="w-full h-40 object-contain mb-4" />
+            <h3 class="text-xl font-bold mb-2">Parabole standard</h3>
+            <ul class="text-slate-600 space-y-1">
+              <li>✓ Diamètre 60 à 80 cm</li>
+              <li>✓ 1 à 4 sorties TV</li>
+              <li>✓ Fixation murale ou sur mât</li>
+              <li>✓ Réglage précis inclus</li>
+            </ul>
+          </div>
+          
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="text-6xl text-center mb-4">📡</div>
+            <h3 class="text-xl font-bold mb-2">Bi-tête / Multi-satellites</h3>
+            <ul class="text-slate-600 space-y-1">
+              <li>✓ Réception 2 satellites ou plus</li>
+              <li>✓ Support multi-LNB</li>
+              <li>✓ Commutateur DiSEqC</li>
+              <li>✓ Configuration complète</li>
+            </ul>
+          </div>
+          
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="text-6xl text-center mb-4">🏗️</div>
+            <h3 class="text-xl font-bold mb-2">Installation collective</h3>
+            <ul class="text-slate-600 space-y-1">
+              <li>✓ Système centralisé</li>
+              <li>✓ Amplificateurs</li>
+              <li>✓ Répartiteurs multi-appartements</li>
+              <li>✓ Maintenance incluse</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Avantages -->
+    <section class="container mx-auto px-4 py-16">
+      <h2 class="text-3xl font-bold text-center mb-12 text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-cyan-600">
+        Avantages de la réception satellite
+      </h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div class="flex items-start gap-4">
+          <div class="text-3xl">🌍</div>
+          <div>
+            <h3 class="font-bold text-lg mb-1">Centaines de chaînes</h3>
+            <p class="text-slate-600">Accès à des chaînes du monde entier en plusieurs langues</p>
+          </div>
+        </div>
+        
+        <div class="flex items-start gap-4">
+          <div class="text-3xl">🎬</div>
+          <div>
+            <h3 class="font-bold text-lg mb-1">Qualité HD et 4K</h3>
+            <p class="text-slate-600">Image et son de haute qualité, compatible 4K</p>
+          </div>
+        </div>
+        
+        <div class="flex items-start gap-4">
+          <div class="text-3xl">💶</div>
+          <div>
+            <h3 class="font-bold text-lg mb-1">Chaînes gratuites</h3>
+            <p class="text-slate-600">Nombreuses chaînes en clair sans abonnement</p>
+          </div>
+        </div>
+        
+        <div class="flex items-start gap-4">
+          <div class="text-3xl">📶</div>
+          <div>
+            <h3 class="font-bold text-lg mb-1">Signal stable</h3>
+            <p class="text-slate-600">Réception fiable même en zone rurale</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-gradient-to-r from-emerald-600 to-cyan-600 py-12">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold text-white mb-4">
+          Envie de plus de chaînes ?
+        </h2>
+        <p class="text-gray-100 mb-8 text-lg">
+          Installation professionnelle de paraboles • Réglage précis • Garantie
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a 
+            href="tel:0556869009" 
+            class="bg-white text-emerald-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
+          >
+            📞 05 56 86 90 09
+          </a>
+          <a 
+            href="/contact" 
+            class="bg-emerald-700/50 backdrop-blur-sm border border-white/30 text-white px-8 py-3 rounded-lg font-semibold hover:bg-emerald-700/70 transition-colors"
+          >
+            Demander un devis gratuit
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

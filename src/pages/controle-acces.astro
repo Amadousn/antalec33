@@ -1,0 +1,324 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Contrôle d'accès à Bordeaux - Interphonie et sécurité - ANTELEC 33">
+  <Header />
+  
+  <main class="mt-20">
+    <!-- Hero section -->
+    <section class="relative h-[400px] overflow-hidden">
+      <img 
+        src="/porte.webp" 
+        alt="Système de contrôle d'accès"
+        class="w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-900/80 to-slate-900/40"></div>
+      <div class="absolute inset-0 flex items-center">
+        <div class="container mx-auto px-4">
+          <h1 class="text-5xl font-bold text-white mb-4">
+            Contrôle d'accès <span class="text-red-500">à Bordeaux</span>
+          </h1>
+          <p class="text-xl text-gray-200 max-w-2xl">
+            Installation, fourniture et dépannage en interphonie et contrôle d'accès
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="container mx-auto px-4 py-16">
+      <h2 class="text-3xl font-bold text-center mb-8 text-slate-800">
+        Nos prestations en interphonie et contrôle d'accès
+      </h2>
+      <p class="text-lg text-slate-600 max-w-3xl mx-auto text-center mb-12">
+        L'entreprise <strong>ANTELEC 33 à Bordeaux</strong> en Gironde (33) effectue <strong>l'installation, la fourniture et le dépannage</strong> 
+        dans le domaine de l'interphonie et du contrôle d'accès pour le <strong>résidentiel, le particulier et le professionnel</strong>.
+      </p>
+
+      <!-- Services principaux -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+        <div class="bg-gradient-to-br from-red-50 to-white p-6 rounded-xl border-2 border-red-200">
+          <div class="text-4xl mb-3 text-center">📦</div>
+          <h3 class="text-xl font-bold text-center mb-2">Fourniture</h3>
+          <p class="text-slate-600 text-center">Matériel professionnel de grandes marques</p>
+        </div>
+        <div class="bg-gradient-to-br from-red-50 to-white p-6 rounded-xl border-2 border-red-200">
+          <div class="text-4xl mb-3 text-center">🔧</div>
+          <h3 class="text-xl font-bold text-center mb-2">Installation</h3>
+          <p class="text-slate-600 text-center">Pose professionnelle certifiée</p>
+        </div>
+        <div class="bg-gradient-to-br from-red-50 to-white p-6 rounded-xl border-2 border-red-200">
+          <div class="text-4xl mb-3 text-center">🛠️</div>
+          <h3 class="text-xl font-bold text-center mb-2">Dépannage</h3>
+          <p class="text-slate-600 text-center">Intervention rapide et efficace</p>
+        </div>
+      </div>
+
+      <!-- Nos services détaillés -->
+      <div class="mb-16">
+        <h3 class="text-2xl font-bold mb-8 text-red-600 text-center">Nos Services Complets</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          {[
+            "Interphonie",
+            "Centrale Vigik",
+            "Bandeaux ventouses",
+            "Serrurerie électrique",
+            "Digicode",
+            "Portillons portails automatiques",
+            "Pass PTT",
+            "Vidéophone",
+            "Vidéosurveillance"
+          ].map(service => (
+            <div class="bg-white p-4 rounded-lg shadow-md border border-red-100 hover:border-red-300 transition-all hover:shadow-lg">
+              <p class="flex items-center">
+                <span class="text-red-500 mr-3 text-lg">✓</span>
+                <span class="text-slate-700 font-medium">{service}</span>
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- Section détaillée des services -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+        <div>
+          <h3 class="text-2xl font-bold mb-6 text-slate-800">
+            De l'installation aux travaux de rénovation
+          </h3>
+          <p class="text-slate-600 mb-6">
+            Nous assurons un <strong>dépannage rapide</strong> de vos installations et de vos <strong>travaux de rénovation</strong> 
+            pour une entière satisfaction dans le domaine du contrôle d'accès.
+          </p>
+          <p class="text-slate-600 mb-6">
+            Nous sommes spécialisés dans les <strong>installations en contrôle d'accès</strong> pour le résidentiel, 
+            le particulier et le professionnel.
+          </p>
+          <div class="bg-red-50 p-6 rounded-xl border-l-4 border-red-500">
+            <h4 class="font-bold text-lg mb-2">Particuliers</h4>
+            <p class="text-slate-600">
+              Nous effectuons la pose de <strong>vidéophones et vidéosurveillance</strong> 
+              adaptés à vos besoins résidentiels.
+            </p>
+          </div>
+        </div>
+        
+        <div>
+          <img 
+            src="/aiphone.webp" 
+            alt="Installation interphone"
+            class="rounded-xl shadow-xl mb-6"
+          />
+          <div class="bg-slate-100 p-6 rounded-xl">
+            <h4 class="font-bold text-lg mb-3 text-slate-800">Professionnels & Syndics</h4>
+            <p class="text-slate-600 mb-3">
+              Solutions complètes pour immeubles, entreprises et commerces :
+            </p>
+            <ul class="space-y-2 text-slate-700">
+              <li class="flex items-center">
+                <span class="text-red-500 mr-2">•</span>
+                Centrales collectives Vigik
+              </li>
+              <li class="flex items-center">
+                <span class="text-red-500 mr-2">•</span>
+                Systèmes multi-appartements
+              </li>
+              <li class="flex items-center">
+                <span class="text-red-500 mr-2">•</span>
+                Gestion des accès PTT
+              </li>
+              <li class="flex items-center">
+                <span class="text-red-500 mr-2">•</span>
+                Maintenance et contrats
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solutions détaillées -->
+    <section class="bg-slate-100 py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-slate-800">
+          Nos Solutions Détaillées
+        </h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Interphonie -->
+          <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="bg-gradient-to-r from-red-600 to-red-700 p-4">
+              <h3 class="text-xl font-bold text-white text-center">Interphonie</h3>
+            </div>
+            <div class="p-6">
+              <ul class="text-slate-600 space-y-2">
+                <li>✓ Interphones audio</li>
+                <li>✓ Platines de rue anti-vandale</li>
+                <li>✓ Postes intérieurs design</li>
+                <li>✓ Systèmes filaires et sans fil</li>
+                <li>✓ Multi-postes pour immeubles</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Vidéophone -->
+          <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="bg-gradient-to-r from-red-600 to-red-700 p-4">
+              <h3 class="text-xl font-bold text-white text-center">Vidéophone</h3>
+            </div>
+            <div class="p-6">
+              <ul class="text-slate-600 space-y-2">
+                <li>✓ Écrans couleur HD 7" et 10"</li>
+                <li>✓ Vision nocturne infrarouge</li>
+                <li>✓ Enregistrement des visiteurs</li>
+                <li>✓ Connexion smartphone</li>
+                <li>✓ Ouverture à distance</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Contrôle d'accès -->
+          <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="bg-gradient-to-r from-red-600 to-red-700 p-4">
+              <h3 class="text-xl font-bold text-white text-center">Contrôle d'accès</h3>
+            </div>
+            <div class="p-6">
+              <ul class="text-slate-600 space-y-2">
+                <li>✓ Digicode rétroéclairé</li>
+                <li>✓ Lecteurs de badges RFID</li>
+                <li>✓ Centrale Vigik</li>
+                <li>✓ Pass PTT normalisé</li>
+                <li>✓ Badges résidents</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Serrurerie électrique -->
+          <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="bg-gradient-to-r from-slate-800 to-slate-900 p-4">
+              <h3 class="text-xl font-bold text-white text-center">Serrurerie électrique</h3>
+            </div>
+            <div class="p-6">
+              <ul class="text-slate-600 space-y-2">
+                <li>✓ Gâches électriques</li>
+                <li>✓ Ventouses électromagnétiques</li>
+                <li>✓ Serrures motorisées</li>
+                <li>✓ Bandeaux ventouses 300/600kg</li>
+                <li>✓ Ferme-portes automatiques</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Automatismes -->
+          <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="bg-gradient-to-r from-slate-800 to-slate-900 p-4">
+              <h3 class="text-xl font-bold text-white text-center">Automatismes</h3>
+            </div>
+            <div class="p-6">
+              <ul class="text-slate-600 space-y-2">
+                <li>✓ Portails battants et coulissants</li>
+                <li>✓ Portillons automatiques</li>
+                <li>✓ Motorisation de portes</li>
+                <li>✓ Télécommandes et claviers</li>
+                <li>✓ Photocellules de sécurité</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Vidéosurveillance -->
+          <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="bg-gradient-to-r from-slate-800 to-slate-900 p-4">
+              <h3 class="text-xl font-bold text-white text-center">Vidéosurveillance</h3>
+            </div>
+            <div class="p-6">
+              <ul class="text-slate-600 space-y-2">
+                <li>✓ Caméras IP Full HD</li>
+                <li>✓ Enregistreurs numériques</li>
+                <li>✓ Détection de mouvement</li>
+                <li>✓ Vision à distance</li>
+                <li>✓ Stockage cloud sécurisé</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pourquoi nous choisir -->
+    <section class="container mx-auto px-4 py-16">
+      <h2 class="text-3xl font-bold text-center mb-12 text-slate-800">
+        Pourquoi choisir ANTELEC 33 ?
+      </h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="text-center">
+          <div class="bg-red-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-3xl">⚡</span>
+          </div>
+          <h3 class="font-bold text-lg mb-2">Dépannage rapide</h3>
+          <p class="text-slate-600 text-sm">Intervention dans la journée sur Bordeaux</p>
+        </div>
+        <div class="text-center">
+          <div class="bg-red-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-3xl">🏆</span>
+          </div>
+          <h3 class="font-bold text-lg mb-2">Expertise reconnue</h3>
+          <p class="text-slate-600 text-sm">Spécialistes depuis plus de 10 ans</p>
+        </div>
+        <div class="text-center">
+          <div class="bg-red-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-3xl">📋</span>
+          </div>
+          <h3 class="font-bold text-lg mb-2">Devis gratuit</h3>
+          <p class="text-slate-600 text-sm">Étude personnalisée sans engagement</p>
+        </div>
+        <div class="text-center">
+          <div class="bg-red-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-3xl">✅</span>
+          </div>
+          <h3 class="font-bold text-lg mb-2">Garantie qualité</h3>
+          <p class="text-slate-600 text-sm">Matériel certifié et installation garantie</p>
+        </div>
+      </div>
+
+      <div class="mt-12 bg-gradient-to-r from-red-50 to-white rounded-2xl p-8 border border-red-200">
+        <p class="text-center text-lg text-slate-700">
+          <strong>ANTELEC 33</strong> reste à votre disposition pour toutes demandes de renseignements.
+          <br />
+          N'hésitez pas à nous contacter pour discuter de votre projet !
+        </p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-gradient-to-r from-red-600 to-red-700 py-12">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold text-white mb-4">
+          Sécurisez votre propriété avec ANTELEC 33
+        </h2>
+        <p class="text-gray-100 mb-8 text-lg max-w-2xl mx-auto">
+          Installation, fourniture et dépannage rapide. 
+          Devis gratuit et sans engagement.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a 
+            href="tel:0556869009" 
+            class="bg-white text-red-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-50 transition-colors"
+          >
+            📞 05 56 86 90 09
+          </a>
+          <a 
+            href="/contact" 
+            class="bg-red-800/50 backdrop-blur-sm border border-white/30 text-white px-8 py-3 rounded-lg font-semibold hover:bg-red-800/70 transition-colors"
+          >
+            📝 Demander un devis gratuit
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

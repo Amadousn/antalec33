@@ -1,0 +1,152 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+---
+
+<Layout title="CCAS - Laurac-en-Vivarais" description="Centre Communal d'Action Sociale de Laurac-en-Vivarais">
+	<Header />
+	
+	<section class="py-20 bg-gradient-to-br from-blue-50 to-indigo-50">
+		<div class="container mx-auto px-4">
+			<div class="max-w-4xl mx-auto">
+				<div class="mb-8">
+					<a href="/" class="inline-flex items-center text-blue-600 hover:text-blue-700 font-medium mb-4">
+						<svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+						</svg>
+						Retour à l'accueil
+					</a>
+					<h1 class="text-5xl font-bold text-gray-900 mb-4">Centre Communal d'Action Sociale</h1>
+					<p class="text-xl text-gray-600">CCAS - Accompagnement et solidarité</p>
+				</div>
+
+				<div class="bg-white rounded-3xl shadow-xl p-8 md:p-12">
+					<div class="prose prose-lg max-w-none">
+						<p class="text-gray-700 leading-relaxed mb-8">
+							Le Centre Communal d'Action Sociale (CCAS) est un établissement public communal chargé de l'animation 
+							de l'action sociale sur le territoire de Laurac-en-Vivarais. Il intervient dans de nombreux domaines 
+							pour aider les personnes en difficulté.
+						</p>
+
+						<h2 class="text-3xl font-bold text-gray-900 mb-6">Missions du CCAS</h2>
+						
+						<div class="grid md:grid-cols-2 gap-6 mb-8">
+							<div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-6 border border-blue-200">
+								<div class="flex items-start">
+									<div class="p-3 bg-blue-600 rounded-xl mr-4">
+										<svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+											<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+										</svg>
+									</div>
+									<div>
+										<h3 class="text-xl font-bold text-gray-900 mb-2">Aide sociale</h3>
+										<p class="text-gray-600">Accompagnement des personnes en difficulté, instruction des dossiers d'aide sociale</p>
+									</div>
+								</div>
+							</div>
+
+							<div class="bg-gradient-to-br from-indigo-50 to-purple-50 rounded-2xl p-6 border border-indigo-200">
+								<div class="flex items-start">
+									<div class="p-3 bg-indigo-600 rounded-xl mr-4">
+										<svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+											<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+										</svg>
+									</div>
+									<div>
+										<h3 class="text-xl font-bold text-gray-900 mb-2">Aide aux personnes âgées</h3>
+										<p class="text-gray-600">Maintien à domicile, portage de repas, aide aux démarches</p>
+									</div>
+								</div>
+							</div>
+
+							<div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-6 border border-purple-200">
+								<div class="flex items-start">
+									<div class="p-3 bg-purple-600 rounded-xl mr-4">
+										<svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+											<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+										</svg>
+									</div>
+									<div>
+										<h3 class="text-xl font-bold text-gray-900 mb-2">Aide aux familles</h3>
+										<p class="text-gray-600">Soutien aux familles en difficulté, aide alimentaire</p>
+									</div>
+								</div>
+							</div>
+
+							<div class="bg-gradient-to-br from-pink-50 to-red-50 rounded-2xl p-6 border border-pink-200">
+								<div class="flex items-start">
+									<div class="p-3 bg-pink-600 rounded-xl mr-4">
+										<svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+											<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+										</svg>
+									</div>
+									<div>
+										<h3 class="text-xl font-bold text-gray-900 mb-2">Information et orientation</h3>
+										<p class="text-gray-600">Orientation vers les services compétents, information sur les droits</p>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<h2 class="text-3xl font-bold text-gray-900 mb-6 mt-12">Contact CCAS</h2>
+						
+						<div class="bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl p-8 text-white">
+							<div class="grid md:grid-cols-2 gap-6">
+								<div>
+									<h3 class="text-2xl font-bold mb-4">Permanences</h3>
+									<div class="space-y-3">
+										<div class="flex items-start">
+											<svg class="w-6 h-6 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+												<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+											</svg>
+											<div>
+												<p class="font-semibold">Sur rendez-vous</p>
+												<p class="text-blue-100">Contactez la mairie pour prendre rendez-vous</p>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div>
+									<h3 class="text-2xl font-bold mb-4">Nous contacter</h3>
+									<div class="space-y-3">
+										<div class="flex items-center">
+											<svg class="w-6 h-6 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+												<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+											</svg>
+											<span>04 75 36 83 19</span>
+										</div>
+										<div class="flex items-start">
+											<svg class="w-6 h-6 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+												<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+												<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+											</svg>
+											<span>20 place du Souvenir<br>07110 Laurac-en-Vivarais</span>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="mt-8 bg-yellow-50 border border-yellow-200 rounded-2xl p-6">
+							<div class="flex items-start">
+								<svg class="w-6 h-6 text-yellow-600 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+									<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+								</svg>
+								<div>
+									<h4 class="font-bold text-gray-900 mb-2">Confidentialité</h4>
+									<p class="text-gray-700">
+										Tous les entretiens avec le CCAS sont confidentiels. N'hésitez pas à nous contacter 
+										si vous rencontrez des difficultés, quelle que soit votre situation.
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<Footer />
+</Layout>

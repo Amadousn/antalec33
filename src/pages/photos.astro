@@ -1,0 +1,183 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+const photos = [
+  { src: "/hero1.webp", alt: "Installation électrique", category: "Électricité" },
+  { src: "/tableau.webp", alt: "Tableau électrique", category: "Électricité" },
+  { src: "/tableau2.webp", alt: "Armoire électrique", category: "Électricité" },
+  { src: "/radiateur.webp", alt: "Radiateur électrique", category: "Électricité" },
+  { src: "/prise.png", alt: "Installation prises", category: "Électricité" },
+  { src: "/ampoule.png", alt: "Éclairage", category: "Électricité" },
+  { src: "/antenne.webp", alt: "Installation antenne", category: "Antennes" },
+  { src: "/antenne2.webp", alt: "Antenne TV", category: "Antennes" },
+  { src: "/parabole.webp", alt: "Parabole satellite", category: "Paraboles" },
+  { src: "/satelite.webp", alt: "Réception satellite", category: "Paraboles" },
+  { src: "/aiphone.webp", alt: "Interphone Aiphone", category: "Contrôle d'accès" },
+  { src: "/urmet.webp", alt: "Vidéophone Urmet", category: "Contrôle d'accès" },
+  { src: "/porte.webp", alt: "Contrôle d'accès", category: "Contrôle d'accès" },
+  { src: "/carte.webp", alt: "Lecteur de badge", category: "Contrôle d'accès" },
+  { src: "/camera.webp", alt: "Caméra surveillance", category: "Vidéosurveillance" },
+  { src: "/camera2.webp", alt: "Installation caméra", category: "Vidéosurveillance" },
+  { src: "/appareil.webp", alt: "Électroménager", category: "Électroménager" },
+  { src: "/reparation.webp", alt: "Dépannage", category: "Dépannage" },
+  { src: "/vehicule.png", alt: "Véhicule ANTELEC 33", category: "Entreprise" },
+  { src: "/devant.jpeg", alt: "Devanture entreprise", category: "Entreprise" },
+];
+
+const categories = ["Tous", ...new Set(photos.map(p => p.category))];
+---
+
+<Layout title="Photos de nos réalisations - ANTELEC 33">
+  <Header />
+  
+  <main class="mt-20">
+    <!-- Hero section -->
+    <section class="bg-gradient-to-r from-slate-900 to-slate-800 py-16">
+      <div class="container mx-auto px-4 text-center">
+        <h1 class="text-5xl font-bold text-white mb-4">
+          Nos <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400">Réalisations</span>
+        </h1>
+        <p class="text-xl text-gray-300 max-w-2xl mx-auto">
+          Découvrez nos installations et interventions en images
+        </p>
+      </div>
+    </section>
+
+    <!-- Filtres -->
+    <section class="sticky top-20 z-40 bg-white border-b border-slate-200 py-4">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-wrap gap-2 justify-center">
+          {categories.map(category => (
+            <button 
+              data-category={category}
+              class="filter-btn px-4 py-2 rounded-lg font-medium transition-all duration-300 
+                     bg-slate-100 text-slate-700 hover:bg-emerald-500 hover:text-white"
+            >
+              {category}
+            </button>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Galerie -->
+    <section class="container mx-auto px-4 py-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        {photos.map(photo => (
+          <div 
+            class="photo-item group relative overflow-hidden rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300"
+            data-category={photo.category}
+          >
+            <img 
+              src={photo.src} 
+              alt={photo.alt}
+              class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent 
+                        opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <div class="absolute bottom-0 left-0 right-0 p-4 text-white">
+                <p class="font-bold">{photo.alt}</p>
+                <p class="text-sm text-emerald-400">{photo.category}</p>
+              </div>
+            </div>
+            <div class="absolute top-2 right-2 bg-emerald-500/90 backdrop-blur-sm text-white text-xs px-2 py-1 rounded-full">
+              {photo.category}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <!-- Modal pour agrandir les images -->
+    <div id="imageModal" class="hidden fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4">
+      <div class="relative max-w-5xl max-h-full">
+        <img id="modalImage" src="" alt="" class="max-w-full max-h-[90vh] object-contain" />
+        <button id="closeModal" class="absolute top-4 right-4 text-white text-4xl hover:text-emerald-400 transition-colors">
+          ×
+        </button>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <section class="bg-gradient-to-r from-emerald-600 to-cyan-600 py-12">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold text-white mb-4">
+          Un projet en tête ?
+        </h2>
+        <p class="text-gray-100 mb-8 text-lg">
+          Contactez-nous pour réaliser vos travaux d'électricité et installations
+        </p>
+        <a 
+          href="/contact" 
+          class="inline-block bg-white text-emerald-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
+        >
+          Demander un devis gratuit
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>
+
+<script>
+  // Filtrage des photos
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const photoItems = document.querySelectorAll('.photo-item');
+  
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const category = btn.getAttribute('data-category');
+      
+      // Mise à jour des boutons
+      filterBtns.forEach(b => {
+        b.classList.remove('bg-emerald-500', 'text-white');
+        b.classList.add('bg-slate-100', 'text-slate-700');
+      });
+      btn.classList.remove('bg-slate-100', 'text-slate-700');
+      btn.classList.add('bg-emerald-500', 'text-white');
+      
+      // Filtrage des photos
+      photoItems.forEach(item => {
+        if (category === 'Tous' || item.getAttribute('data-category') === category) {
+          item.classList.remove('hidden');
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+    });
+  });
+  
+  // Activer "Tous" par défaut
+  filterBtns[0]?.classList.remove('bg-slate-100', 'text-slate-700');
+  filterBtns[0]?.classList.add('bg-emerald-500', 'text-white');
+  
+  // Modal pour agrandir les images
+  const modal = document.getElementById('imageModal');
+  const modalImage = document.getElementById('modalImage') as HTMLImageElement;
+  const closeModal = document.getElementById('closeModal');
+  
+  photoItems.forEach(item => {
+    const img = item.querySelector('img');
+    img?.addEventListener('click', () => {
+      if (modal && modalImage) {
+        modal.classList.remove('hidden');
+        modalImage.src = img.src;
+        modalImage.alt = img.alt;
+      }
+    });
+  });
+  
+  closeModal?.addEventListener('click', () => {
+    modal?.classList.add('hidden');
+  });
+  
+  modal?.addEventListener('click', (e) => {
+    if (e.target === modal) {
+      modal.classList.add('hidden');
+    }
+  });
+</script>

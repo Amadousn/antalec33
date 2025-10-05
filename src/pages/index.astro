@@ -1,0 +1,197 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+import Footer from '../components/Footer.astro';
+
+const services = [
+  {
+    title: "Électricité générale",
+    description: "Installation, mise aux normes, dépannage, maintenance et rénovation électrique. Chauffage, éclairage, tableau électrique.",
+    icon: "⚡",
+    image: "/tableau2.webp",
+    link: "/electricite-generale"
+  },
+  {
+    title: "Antennes TV",
+    description: "Réhabilitation et installation d'antennes individuelles ou collectives. Réception TNT, satellite, paraboles.",
+    icon: "📡",
+    image: "/antenne2.webp",
+    link: "/antennes-tv"
+  },
+  {
+    title: "Contrôle d'accès",
+    description: "Interphone, vidéophone, platine de rue, badges, contrôle d'accès et vidéosurveillance.",
+    icon: "🔐",
+    image: "/aiphone.webp",
+    link: "/controle-acces"
+  }
+];
+---
+
+<Layout title="ANTELEC 33 - Électricien professionnel">
+  <Header />
+  <Hero />
+  
+  <main class="container mx-auto px-4 py-12">
+    <!-- Section présentation -->
+    <section class="text-center mb-16">
+      <h1 class="text-4xl font-bold mb-4">
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-red-800">
+          Votre expert électricien à Bordeaux
+        </span>
+      </h1>
+      <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+        Solutions complètes en électricité, domotique et sécurité.
+        Intervention rapide, travail certifié, garantie décennale.
+      </p>
+    </section>
+
+    <!-- Section services -->
+    <section id="services" class="mb-16">
+      <h2 class="text-3xl font-bold text-center mb-12">
+        <span class="text-slate-800">
+          Nos Services
+        </span>
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {services.map((service) => (
+          <ServiceCard {...service} />
+        ))}
+      </div>
+    </section>
+
+    <!-- Section CTA -->
+    <section class="bg-gradient-to-br from-red-600 to-red-700 rounded-2xl p-8 text-white text-center shadow-2xl shadow-red-500/20">
+      <h2 class="text-3xl font-bold mb-4">Besoin d'un devis ?</h2>
+      <p class="text-xl mb-6">
+        Contactez-nous pour une estimation gratuite et sans engagement
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a 
+          href="tel:0556869009" 
+          class="bg-white text-red-600 px-8 py-3 rounded-xl font-semibold hover:bg-gray-50 transition-all duration-300 shadow-lg hover:shadow-xl"
+        >
+          📞 05 56 86 90 09
+        </a>
+        <a 
+          href="#contact" 
+          class="bg-red-800/50 backdrop-blur-sm border border-white/20 text-white px-8 py-3 rounded-xl font-semibold hover:bg-red-800/70 transition-all duration-300"
+        >
+          Demander un devis
+        </a>
+      </div>
+    </section>
+
+    <!-- Section points forts -->
+    <section class="mt-16">
+      <h2 class="text-3xl font-bold text-center mb-12">
+        <span class="text-slate-800">
+          Les points forts d'ANTELEC 33
+        </span>
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-xl shadow-lg border border-red-100 hover:border-red-300 transition-all">
+          <div class="text-4xl mb-3 text-red-500">💰</div>
+          <h3 class="text-xl font-bold mb-2 text-slate-800">Devis gratuit</h3>
+          <p class="text-slate-600">
+            Estimation transparente et détaillée sans engagement
+          </p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg border border-red-100 hover:border-red-300 transition-all">
+          <div class="text-4xl mb-3 text-red-500">⚡</div>
+          <h3 class="text-xl font-bold mb-2 text-slate-800">Intervention rapide</h3>
+          <p class="text-slate-600">
+            Réactivité et disponibilité pour tous vos projets
+          </p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg border border-red-100 hover:border-red-300 transition-all">
+          <div class="text-4xl mb-3 text-red-500">🏢</div>
+          <h3 class="text-xl font-bold mb-2 text-slate-800">Maintenance Immobilière</h3>
+          <p class="text-slate-600">
+            Services Multi-techniques pour vos bâtiments
+          </p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg border border-red-100 hover:border-red-300 transition-all">
+          <div class="text-4xl mb-3 text-red-500">📍</div>
+          <h3 class="text-xl font-bold mb-2 text-slate-800">Bordeaux et alentours</h3>
+          <p class="text-slate-600">
+            Interventions sur Bordeaux et sa métropole
+          </p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg border border-red-100 hover:border-red-300 transition-all">
+          <div class="text-4xl mb-3 text-red-500">👥</div>
+          <h3 class="text-xl font-bold mb-2 text-slate-800">Tous publics</h3>
+          <p class="text-slate-600">
+            Particuliers et professionnels
+          </p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg border border-red-100 hover:border-red-300 transition-all">
+          <div class="text-4xl mb-3 text-red-500">✅</div>
+          <h3 class="text-xl font-bold mb-2 text-slate-800">Entreprise certifiée</h3>
+          <p class="text-slate-600">
+            Qualifiée avec toutes les assurances nécessaires
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section véhicule d'entreprise -->
+    <section class="mt-16 mb-16">
+      <div class="bg-gradient-to-r from-slate-900 to-slate-800 rounded-2xl overflow-hidden">
+        <div class="grid grid-cols-1 md:grid-cols-2 items-center">
+          <div class="p-8 md:p-12">
+            <h2 class="text-3xl font-bold mb-4">
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-400 to-red-600">
+                Toujours proche de vous
+              </span>
+            </h2>
+            <p class="text-gray-300 text-lg mb-6">
+              Notre flotte de véhicules équipés nous permet d'intervenir rapidement partout en Gironde.
+            </p>
+            <ul class="space-y-3 text-gray-300">
+              <li class="flex items-center">
+                <span class="text-red-400 mr-3">✓</span>
+                Véhicules entièrement équipés
+              </li>
+              <li class="flex items-center">
+                <span class="text-red-400 mr-3">✓</span>
+                Stock de pièces disponible
+              </li>
+              <li class="flex items-center">
+                <span class="text-red-400 mr-3">✓</span>
+                Intervention dans l'heure
+              </li>
+            </ul>
+          </div>
+          <div class="h-full">
+            <img 
+              src="/vehicule.png" 
+              alt="Véhicule ANTELEC 33"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section zone d'intervention -->
+    <section class="mt-16 bg-gradient-to-br from-red-50 to-white rounded-2xl p-8 border border-red-200">
+      <h2 class="text-3xl font-bold text-center mb-6">
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-red-800">
+          Zone d'intervention
+        </span>
+      </h2>
+      <p class="text-center text-lg text-slate-700 font-medium">
+        Nous intervenons à Bordeaux et dans toute sa métropole
+      </p>
+      <p class="text-center text-slate-600 mt-4">
+        Bordeaux • Mérignac • Pessac • Talence • Bègles •
+        Cenon • Lormont • Villenave-d'Ornon • Eysines • Bruges
+      </p>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

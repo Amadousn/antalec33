@@ -1,0 +1,347 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Électricité générale - ANTELEC 33">
+  <Header />
+  
+  <main class="mt-20">
+    <!-- Hero section -->
+    <section class="relative h-[400px] overflow-hidden">
+      <img 
+        src="/tableau2.webp" 
+        alt="Installation électrique"
+        class="w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-900/80 to-slate-900/40"></div>
+      <div class="absolute inset-0 flex items-center">
+        <div class="container mx-auto px-4">
+          <h1 class="text-5xl font-bold text-white mb-4">
+            Électricité <span class="text-red-500">Générale</span>
+          </h1>
+          <p class="text-xl text-gray-200 max-w-2xl">
+            Installation, rénovation et mise aux normes de vos installations électriques
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section prestations détaillées -->
+    <section class="container mx-auto px-4 py-16">
+      <h2 class="text-3xl font-bold text-center mb-12 text-slate-800">
+        Nos Prestations en Électricité Générale
+      </h2>
+
+      <!-- Installation électrique avec photo -->
+      <div class="mb-12">
+        <h3 class="text-2xl font-bold mb-6 text-red-600 flex items-center">
+          <span class="text-3xl mr-3">⚡</span> Installation électrique
+        </h3>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {[
+                "Fourniture", "Installation", "Dépannage", "Neuf & rénovation",
+                "Chauffe-eau électrique", "Chauffage électrique", "Climatisation électrique",
+                "Mise aux normes électriques", "Installation basse tension",
+                "Installation électrique haute et moyenne tension",
+                "Installation courants alternatif & continu",
+                "Installation courants faible & fort"
+              ].map(item => (
+                <div class="bg-white p-4 rounded-lg shadow-md border border-red-100 hover:border-red-300 transition-all">
+                  <p class="flex items-center">
+                    <span class="text-red-500 mr-2">✓</span>
+                    <span class="text-slate-700">{item}</span>
+                  </p>
+                </div>
+              ))}
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+              {[
+                "Installation électrique bâtiments industriels",
+                "Installation électrique habitat collectif",
+                "Installation électrique extérieure",
+                "Installation électrique intérieure",
+                "Installation électrique magasins & commerces",
+                "Travaux d'électricité générale"
+              ].map(item => (
+                <div class="bg-white p-4 rounded-lg shadow-md border border-red-100 hover:border-red-300 transition-all">
+                  <p class="flex items-center">
+                    <span class="text-red-500 mr-2">✓</span>
+                    <span class="text-slate-700">{item}</span>
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div>
+            <img src="/tableau.webp" alt="Installation tableau électrique" class="w-full h-full object-cover rounded-xl shadow-xl" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Pour qui ? -->
+      <div class="bg-gradient-to-r from-red-50 to-white rounded-2xl p-8 mb-12 border border-red-200">
+        <h3 class="text-2xl font-bold mb-4 text-center text-slate-800">Pour qui ?</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+          <div class="text-center">
+            <div class="text-4xl mb-2">🏠</div>
+            <h4 class="font-bold text-lg">Particuliers</h4>
+            <p class="text-slate-600">Électricité domestique pour votre habitation</p>
+          </div>
+          <div class="text-center">
+            <div class="text-4xl mb-2">🏢</div>
+            <h4 class="font-bold text-lg">Professionnels</h4>
+            <p class="text-slate-600">Solutions pour entreprises et commerces</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Travaux électriques spécifiques avec photo -->
+      <div class="mb-12">
+        <h3 class="text-2xl font-bold mb-6 text-red-600 flex items-center">
+          <span class="text-3xl mr-3">🔧</span> Travaux électriques spécifiques
+        </h3>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-white p-4 rounded-lg shadow-md border-l-4 border-red-500">
+              <h4 class="font-bold mb-2">Électricité domestique</h4>
+              <ul class="text-sm text-slate-600 space-y-1">
+                <li>• Encastrement de gaine électrique</li>
+                <li>• Mise aux normes électriques</li>
+                <li>• Pose d'armoire électrique</li>
+                <li>• Pose de disjoncteur</li>
+                <li>• Pose de tableau électrique</li>
+              </ul>
+            </div>
+            <div class="bg-white p-4 rounded-lg shadow-md border-l-4 border-red-500">
+              <h4 class="font-bold mb-2">Éclairage & Détection</h4>
+              <ul class="text-sm text-slate-600 space-y-1">
+                <li>• Détecteur de mouvement</li>
+                <li>• Éclairage extérieur candélabre</li>
+                <li>• Solutions d'éclairage LED</li>
+                <li>• Éclairage de sécurité</li>
+              </ul>
+            </div>
+            <div class="bg-white p-4 rounded-lg shadow-md border-l-4 border-red-500">
+              <h4 class="font-bold mb-2">Câblage spécialisé</h4>
+              <ul class="text-sm text-slate-600 space-y-1">
+                <li>• Câblage d'armoire électrique</li>
+                <li>• Câblage informatique</li>
+                <li>• Câblage multimédia</li>
+                <li>• Pose de toutes antennes</li>
+              </ul>
+            </div>
+            <div class="bg-white p-4 rounded-lg shadow-md border-l-4 border-red-500">
+              <h4 class="font-bold mb-2">Équipements divers</h4>
+              <ul class="text-sm text-slate-600 space-y-1">
+                <li>• Installation de VMC</li>
+                <li>• Pose de prises spécialisées</li>
+                <li>• Installation domotique</li>
+                <li>• Bornes de recharge</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <img src="/prise.png" alt="Installation de prises électriques" class="w-full h-full object-cover rounded-xl shadow-xl" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Installations spécifiques avec photo -->
+      <div class="mb-12 bg-slate-100 rounded-2xl p-8">
+        <h3 class="text-2xl font-bold mb-6 text-slate-800 text-center">
+          Installations spécifiques
+        </h3>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="bg-white p-6 rounded-xl shadow-md">
+                <div class="flex items-center mb-3">
+                  <span class="text-3xl mr-3">🔥</span>
+                  <h4 class="font-bold text-lg">Installation de chauffage électrique</h4>
+                </div>
+                <p class="text-slate-600">Pose et raccordement de tous types de chauffages électriques</p>
+              </div>
+              <div class="bg-white p-6 rounded-xl shadow-md">
+                <div class="flex items-center mb-3">
+                  <span class="text-3xl mr-3">💧</span>
+                  <h4 class="font-bold text-lg">Installation de chauffe-eau électrique</h4>
+                </div>
+                <p class="text-slate-600">Installation et remplacement de ballons d'eau chaude</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <img src="/radiateur.webp" alt="Installation chauffage électrique" class="w-full h-64 object-cover rounded-xl shadow-xl" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Réparations électriques avec photo -->
+      <div class="mb-12">
+        <h3 class="text-2xl font-bold mb-6 text-red-600 flex items-center">
+          <span class="text-3xl mr-3">🔨</span> Réparations électriques
+        </h3>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div>
+            <img src="/tableau2.webp" alt="Réparation tableau électrique" class="w-full h-64 object-cover rounded-xl shadow-lg" />
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {[
+              "Dépannage de disjoncteur",
+              "Dépannage d'éclairage",
+              "Dépannage suite à court circuit",
+              "Dépannage tableau électrique",
+              "Recherche de panne électrique",
+              "Remplacement de composants défectueux"
+            ].map(item => (
+              <div class="bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition-all group">
+                <p class="flex items-center">
+                  <span class="text-red-500 mr-2 group-hover:scale-110 transition-transform">🛠️</span>
+                  <span class="text-slate-700">{item}</span>
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <!-- Autres prestations avec photo -->
+      <div class="mb-12">
+        <h3 class="text-2xl font-bold mb-6 text-red-600 flex items-center">
+          <span class="text-3xl mr-3">📋</span> Autres prestations
+        </h3>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-white p-6 rounded-xl shadow-lg border border-red-100">
+              <h4 class="font-bold text-lg mb-3">♿ Accessibilité PMR</h4>
+              <p class="text-slate-600">Adaptation aux normes pour personnes à mobilité réduite</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg border border-red-100">
+              <h4 class="font-bold text-lg mb-3">📊 Bilan électrique</h4>
+              <p class="text-slate-600">Diagnostic complet de votre installation électrique</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg border border-red-100">
+              <h4 class="font-bold text-lg mb-3">🔄 Contrat de maintenance</h4>
+              <p class="text-slate-600">Contrat de maintenance électrique pour professionnels</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg border border-red-100">
+              <h4 class="font-bold text-lg mb-3">🛡️ Contrat entretien</h4>
+              <p class="text-slate-600">Contrat entretien électrique régulier</p>
+            </div>
+          </div>
+          <div>
+            <img src="/appareil.webp" alt="Installation appareillage électrique" class="w-full h-full object-cover rounded-xl shadow-lg" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Marques partenaires -->
+      <div class="bg-gradient-to-r from-slate-900 to-slate-800 rounded-2xl p-8 text-white">
+        <h3 class="text-2xl font-bold mb-6 text-center">Nos marques partenaires</h3>
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-8 items-center">
+          <div class="text-center">
+            <div class="bg-white rounded-lg p-4">
+              <p class="text-slate-800 font-bold text-xl">Legrand</p>
+            </div>
+          </div>
+          <div class="text-center">
+            <div class="bg-white rounded-lg p-4">
+              <p class="text-slate-800 font-bold text-xl">Schneider</p>
+            </div>
+          </div>
+          <div class="text-center">
+            <div class="bg-white rounded-lg p-4">
+              <p class="text-slate-800 font-bold text-xl">Atlantic</p>
+            </div>
+          </div>
+          <div class="text-center">
+            <div class="bg-white rounded-lg p-4">
+              <p class="text-slate-800 font-bold text-xl">Thermor</p>
+            </div>
+          </div>
+          <div class="text-center">
+            <div class="bg-white rounded-lg p-4">
+              <p class="text-slate-800 font-bold text-xl">Philips</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Les autres services (plus compacts) -->
+    <section class="bg-slate-100 py-12">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8 text-slate-800">
+          Nos autres services
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Contrôle d'accès -->
+          <div class="bg-white rounded-xl shadow-lg p-6">
+            <div class="flex items-center mb-4">
+              <span class="text-3xl mr-3">🔐</span>
+              <h3 class="text-xl font-bold text-slate-800">Contrôle d'accès</h3>
+            </div>
+            <ul class="text-slate-600 space-y-2">
+              <li>• Interphone, vidéophone</li>
+              <li>• Platine de rue</li>
+              <li>• Gestion de badges</li>
+              <li>• Vidéosurveillance</li>
+            </ul>
+            <a href="/controle-acces" class="inline-block mt-4 text-red-600 font-semibold hover:text-red-700">
+              En savoir plus →
+            </a>
+          </div>
+
+          <!-- Antennes -->
+          <div class="bg-white rounded-xl shadow-lg p-6">
+            <div class="flex items-center mb-4">
+              <span class="text-3xl mr-3">📡</span>
+              <h3 class="text-xl font-bold text-slate-800">Antennes</h3>
+            </div>
+            <ul class="text-slate-600 space-y-2">
+              <li>• Réhabilitation d'antennes</li>
+              <li>• Installation individuelle/collective</li>
+              <li>• Paraboles satellite</li>
+              <li>• Dépannage antennes</li>
+            </ul>
+            <a href="/antennes-tv" class="inline-block mt-4 text-red-600 font-semibold hover:text-red-700">
+              En savoir plus →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-gradient-to-r from-red-600 to-red-700 py-12">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold text-white mb-4">
+          Besoin d'un électricien professionnel ?
+        </h2>
+        <p class="text-gray-100 mb-8 text-lg">
+          Contactez-nous pour un devis gratuit et sans engagement
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a 
+            href="tel:0556869009" 
+            class="bg-white text-red-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-50 transition-colors"
+          >
+            📞 05 56 86 90 09
+          </a>
+          <a 
+            href="/contact" 
+            class="bg-red-800/50 backdrop-blur-sm border border-white/30 text-white px-8 py-3 rounded-lg font-semibold hover:bg-red-800/70 transition-colors"
+          >
+            📧 Demander un devis
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

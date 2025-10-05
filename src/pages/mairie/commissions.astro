@@ -1,0 +1,110 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+---
+
+<Layout title="Commissions municipales - Laurac-en-Vivarais" description="Les commissions municipales de Laurac-en-Vivarais">
+	<Header />
+	
+	<section class="py-20 bg-gradient-to-br from-blue-50 to-indigo-50">
+		<div class="container mx-auto px-4">
+			<div class="max-w-4xl mx-auto">
+				<div class="mb-8">
+					<a href="/" class="inline-flex items-center text-blue-600 hover:text-blue-700 font-medium mb-4">
+						<svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+						</svg>
+						Retour à l'accueil
+					</a>
+					<h1 class="text-5xl font-bold text-gray-900 mb-4">Commissions municipales</h1>
+					<p class="text-xl text-gray-600">Travaux et réflexions des élus par thématique</p>
+				</div>
+
+				<div class="bg-white rounded-3xl shadow-xl p-8 md:p-12">
+					<div class="prose prose-lg max-w-none">
+						<p class="text-gray-700 leading-relaxed mb-8">
+							Les commissions municipales sont des groupes de travail composés d'élus du conseil municipal. 
+							Elles se réunissent régulièrement pour étudier les dossiers relevant de leur domaine de compétence 
+							et préparer les délibérations du conseil municipal.
+						</p>
+
+						<h2 class="text-3xl font-bold text-gray-900 mb-6">Rôle des commissions</h2>
+						
+						<div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-2xl p-6 border border-blue-200 mb-8">
+							<div class="flex items-start">
+								<div class="p-3 bg-blue-600 rounded-xl mr-4">
+									<svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+										<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+									</svg>
+								</div>
+								<div>
+									<h3 class="text-xl font-bold text-gray-900 mb-2">Fonction consultative</h3>
+									<p class="text-gray-600">
+										Les commissions étudient les projets, donnent leur avis et formulent des propositions 
+										qui sont ensuite soumises au vote du conseil municipal en séance plénière.
+									</p>
+								</div>
+							</div>
+						</div>
+
+						<h2 class="text-3xl font-bold text-gray-900 mb-6 mt-12">Organisation</h2>
+						
+						<div class="space-y-4">
+							<div class="border border-gray-200 rounded-2xl p-6 hover:shadow-lg transition-shadow">
+								<div class="flex items-start">
+									<div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+										<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+											<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+										</svg>
+									</div>
+									<div class="flex-1">
+										<h3 class="text-xl font-bold text-gray-900 mb-2">Composition des commissions</h3>
+										<p class="text-gray-600">
+											Chaque commission est composée de conseillers municipaux désignés par le conseil. 
+											Un adjoint ou un conseiller en assure la présidence.
+										</p>
+									</div>
+								</div>
+							</div>
+
+							<div class="border border-gray-200 rounded-2xl p-6 hover:shadow-lg transition-shadow">
+								<div class="flex items-start">
+									<div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+										<svg class="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+											<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+										</svg>
+									</div>
+									<div class="flex-1">
+										<h3 class="text-xl font-bold text-gray-900 mb-2">Réunions</h3>
+										<p class="text-gray-600">
+											Les commissions se réunissent en fonction des besoins et de l'actualité municipale, 
+											généralement avant les conseils municipaux pour préparer les dossiers.
+										</p>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="mt-8 bg-blue-50 border border-blue-200 rounded-2xl p-6">
+							<div class="flex items-start">
+								<svg class="w-6 h-6 text-blue-600 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+									<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+								</svg>
+								<div>
+									<h4 class="font-bold text-gray-900 mb-2">Information</h4>
+									<p class="text-gray-700">
+										Pour plus d'informations sur les commissions municipales et leurs travaux, 
+										vous pouvez contacter la mairie au 04 75 36 83 19.
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<Footer />
+</Layout>

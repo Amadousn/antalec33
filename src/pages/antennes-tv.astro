@@ -1,0 +1,342 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Antennes TV - Installation et dépannage - ANTELEC 33">
+  <Header />
+  
+  <main class="mt-20">
+    <!-- Hero section -->
+    <section class="relative h-[400px] overflow-hidden">
+      <img 
+        src="/antenne2.webp" 
+        alt="Installation antenne TV"
+        class="w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-900/80 to-slate-900/40"></div>
+      <div class="absolute inset-0 flex items-center">
+        <div class="container mx-auto px-4">
+          <h1 class="text-5xl font-bold text-white mb-4">
+            Antennes <span class="text-red-500">TV</span>
+          </h1>
+          <p class="text-xl text-gray-200 max-w-2xl">
+            Vente, installation et dépannage de toutes antennes TV et paraboles
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section principale -->
+    <section class="container mx-auto px-4 py-16">
+      <h2 class="text-3xl font-bold text-center mb-12 text-slate-800">
+        Nos Services Antennes & Paraboles
+      </h2>
+
+      <!-- Section 1: Toutes les Antennes -->
+      <div class="mb-16">
+        <div class="bg-gradient-to-r from-red-600 to-red-700 text-white p-6 rounded-t-2xl">
+          <h3 class="text-2xl font-bold flex items-center justify-center">
+            <span class="text-3xl mr-3">📡</span> 
+            Vente et Installation d'Antennes
+          </h3>
+        </div>
+        <div class="bg-white border-x-2 border-b-2 border-red-200 rounded-b-2xl p-8">
+          <p class="text-slate-700 mb-6 text-center">
+            Installation professionnelle de tous types d'antennes pour une réception optimale
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            {[
+              "Antennes Individuelles",
+              "Antennes Collectives",
+              "Antennes Numériques",
+              "Antennes Terrestres",
+              "Antennes TNT",
+              "Antennes Hertziennes",
+              "Antennes Râteau",
+              "Antennes UHF",
+              "Antennes VHF",
+              "Récepteur TNT",
+              "Télécommande universelle",
+              "Amplificateurs de signal"
+            ].map(item => (
+              <div class="flex items-center bg-red-50 p-3 rounded-lg hover:bg-red-100 transition-all">
+                <span class="text-red-500 mr-2 text-lg">✓</span>
+                <span class="text-slate-700 font-medium">{item}</span>
+              </div>
+            ))}
+          </div>
+          
+          <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-slate-50 p-6 rounded-xl">
+              <h4 class="font-bold text-lg mb-3 text-slate-800">📺 Installation TNT HD</h4>
+              <p class="text-slate-600">
+                Installation complète pour recevoir toutes les chaînes de la TNT en haute définition.
+                Orientation optimale et test de signal inclus.
+              </p>
+            </div>
+            <div class="bg-slate-50 p-6 rounded-xl">
+              <h4 class="font-bold text-lg mb-3 text-slate-800">🏢 Antennes Collectives</h4>
+              <p class="text-slate-600">
+                Solutions pour immeubles et copropriétés. Installation et maintenance d'antennes 
+                collectives pour desservir plusieurs logements.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 2: Dépannage -->
+      <div class="mb-16">
+        <div class="bg-gradient-to-r from-slate-800 to-slate-900 text-white p-6 rounded-t-2xl">
+          <h3 class="text-2xl font-bold flex items-center justify-center">
+            <span class="text-3xl mr-3">🔧</span> 
+            Dépannage d'Antennes
+          </h3>
+        </div>
+        <div class="bg-white border-x-2 border-b-2 border-slate-300 rounded-b-2xl p-8">
+          <p class="text-slate-700 mb-6 text-center">
+            Intervention rapide pour tous vos problèmes de réception TV
+          </p>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div>
+              <h4 class="font-bold text-lg mb-4 text-red-600">Nos interventions de dépannage</h4>
+              <ul class="space-y-3">
+                <li class="flex items-start">
+                  <span class="text-red-500 mr-2 mt-1">•</span>
+                  <div>
+                    <strong>Perte de signal</strong>
+                    <p class="text-sm text-slate-600">Diagnostic et résolution des problèmes de réception</p>
+                  </div>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-red-500 mr-2 mt-1">•</span>
+                  <div>
+                    <strong>Image pixellisée</strong>
+                    <p class="text-sm text-slate-600">Amélioration de la qualité d'image</p>
+                  </div>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-red-500 mr-2 mt-1">•</span>
+                  <div>
+                    <strong>Chaînes manquantes</strong>
+                    <p class="text-sm text-slate-600">Recherche et mémorisation des chaînes</p>
+                  </div>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-red-500 mr-2 mt-1">•</span>
+                  <div>
+                    <strong>Antenne cassée</strong>
+                    <p class="text-sm text-slate-600">Remplacement d'antennes endommagées</p>
+                  </div>
+                </li>
+                <li class="flex items-start">
+                  <span class="text-red-500 mr-2 mt-1">•</span>
+                  <div>
+                    <strong>Problème de câblage</strong>
+                    <p class="text-sm text-slate-600">Vérification et remplacement des câbles coaxiaux</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            
+            <div>
+              <div class="bg-red-50 border-2 border-red-200 rounded-xl p-6">
+                <h4 class="font-bold text-lg mb-3 text-slate-800">🚨 Dépannage Express</h4>
+                <ul class="space-y-2 text-slate-700">
+                  <li class="flex items-center">
+                    <span class="text-red-500 mr-2">✓</span>
+                    Diagnostic gratuit par téléphone
+                  </li>
+                  <li class="flex items-center">
+                    <span class="text-red-500 mr-2">✓</span>
+                    Intervention dans la journée
+                  </li>
+                  <li class="flex items-center">
+                    <span class="text-red-500 mr-2">✓</span>
+                    Devis avant intervention
+                  </li>
+                  <li class="flex items-center">
+                    <span class="text-red-500 mr-2">✓</span>
+                    Pièces de rechange en stock
+                  </li>
+                  <li class="flex items-center">
+                    <span class="text-red-500 mr-2">✓</span>
+                    Test de signal après réparation
+                  </li>
+                </ul>
+                <div class="mt-4 pt-4 border-t border-red-200">
+                  <p class="text-center font-bold text-red-600">
+                    📞 Téléphone : 05 56 86 90 09
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 3: Paraboles -->
+      <div class="mb-16">
+        <div class="bg-gradient-to-r from-red-600 to-red-700 text-white p-6 rounded-t-2xl">
+          <h3 class="text-2xl font-bold flex items-center justify-center">
+            <span class="text-3xl mr-3">🛰️</span> 
+            Paraboles Satellite
+          </h3>
+        </div>
+        <div class="bg-white border-x-2 border-b-2 border-red-200 rounded-b-2xl p-8">
+          <p class="text-slate-700 mb-6 text-center">
+            Installation et réglage de paraboles pour la réception satellite
+          </p>
+          
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+            <div>
+              <h4 class="font-bold text-lg mb-4 text-red-600">Installation de Paraboles</h4>
+              <ul class="space-y-3 mb-6">
+                <li class="flex items-center bg-slate-50 p-3 rounded-lg">
+                  <span class="text-red-500 mr-3">🛰️</span>
+                  <span>Paraboles 60cm à 120cm</span>
+                </li>
+                <li class="flex items-center bg-slate-50 p-3 rounded-lg">
+                  <span class="text-red-500 mr-3">📡</span>
+                  <span>Antennes paraboliques discrètes</span>
+                </li>
+                <li class="flex items-center bg-slate-50 p-3 rounded-lg">
+                  <span class="text-red-500 mr-3">📺</span>
+                  <span>Récepteurs satellite HD</span>
+                </li>
+                <li class="flex items-center bg-slate-50 p-3 rounded-lg">
+                  <span class="text-red-500 mr-3">🎯</span>
+                  <span>Pointage satellites (Astra, Hotbird...)</span>
+                </li>
+                <li class="flex items-center bg-slate-50 p-3 rounded-lg">
+                  <span class="text-red-500 mr-3">🔧</span>
+                  <span>Installation sur toit, mur ou balcon</span>
+                </li>
+              </ul>
+            </div>
+            
+            <div>
+              <h4 class="font-bold text-lg mb-4 text-red-600">Services Satellite</h4>
+              <div class="space-y-4">
+                <div class="border-l-4 border-red-500 pl-4">
+                  <h5 class="font-semibold">Installation complète</h5>
+                  <p class="text-sm text-slate-600">Fourniture et pose de la parabole, câblage, configuration du décodeur</p>
+                </div>
+                <div class="border-l-4 border-red-500 pl-4">
+                  <h5 class="font-semibold">Multi-satellites</h5>
+                  <p class="text-sm text-slate-600">Installation pour recevoir plusieurs satellites avec une seule parabole</p>
+                </div>
+                <div class="border-l-4 border-red-500 pl-4">
+                  <h5 class="font-semibold">Réorientation</h5>
+                  <p class="text-sm text-slate-600">Ajustement de paraboles existantes pour améliorer la réception</p>
+                </div>
+                <div class="border-l-4 border-red-500 pl-4">
+                  <h5 class="font-semibold">Maintenance</h5>
+                  <p class="text-sm text-slate-600">Contrat d'entretien pour garantir une réception optimale</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-gradient-to-r from-slate-900 to-slate-800 rounded-xl p-6 text-white">
+            <h4 class="text-xl font-bold mb-4 text-center">Bouquets satellite disponibles</h4>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+              <div>
+                <div class="text-2xl mb-2">🛰️</div>
+                <p class="font-semibold">ASTRA</p>
+                <p class="text-sm text-gray-300">19.2°E</p>
+              </div>
+              <div>
+                <div class="text-2xl mb-2">🛰️</div>
+                <p class="font-semibold">HOTBIRD</p>
+                <p class="text-sm text-gray-300">13°E</p>
+              </div>
+              <div>
+                <div class="text-2xl mb-2">🛰️</div>
+                <p class="font-semibold">EUTELSAT</p>
+                <p class="text-sm text-gray-300">5°W</p>
+              </div>
+              <div>
+                <div class="text-2xl mb-2">🛰️</div>
+                <p class="font-semibold">AUTRES</p>
+                <p class="text-sm text-gray-300">Sur demande</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Avantages -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <div class="bg-white p-6 rounded-xl shadow-lg border border-red-100">
+          <div class="text-3xl mb-3 text-center">✅</div>
+          <h4 class="text-xl font-bold mb-2 text-center">Garantie qualité</h4>
+          <p class="text-slate-600 text-center">Matériel professionnel et installation garantie</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg border border-red-100">
+          <div class="text-3xl mb-3 text-center">⚡</div>
+          <h4 class="text-xl font-bold mb-2 text-center">Intervention rapide</h4>
+          <p class="text-slate-600 text-center">Dépannage dans la journée sur Bordeaux</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg border border-red-100">
+          <div class="text-3xl mb-3 text-center">💰</div>
+          <h4 class="text-xl font-bold mb-2 text-center">Devis gratuit</h4>
+          <p class="text-slate-600 text-center">Estimation transparente sans engagement</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Zone d'intervention -->
+    <section class="bg-slate-100 py-12">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8 text-slate-800">
+          Zone d'intervention
+        </h2>
+        <div class="max-w-3xl mx-auto bg-white rounded-xl shadow-xl p-8">
+          <p class="text-center text-lg text-slate-700 mb-6">
+            Nous intervenons rapidement sur <strong>Bordeaux et sa métropole</strong> pour tous vos besoins en antennes TV et paraboles.
+          </p>
+          <div class="grid grid-cols-2 md:grid-cols-3 gap-4 text-center">
+            <div class="text-slate-600">• Bordeaux</div>
+            <div class="text-slate-600">• Mérignac</div>
+            <div class="text-slate-600">• Pessac</div>
+            <div class="text-slate-600">• Talence</div>
+            <div class="text-slate-600">• Bègles</div>
+            <div class="text-slate-600">• Cenon</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-gradient-to-r from-red-600 to-red-700 py-12">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold text-white mb-4">
+          Besoin d'une installation ou d'un dépannage ?
+        </h2>
+        <p class="text-gray-100 mb-8 text-lg">
+          Nos techniciens interviennent rapidement pour tous vos besoins antennes et paraboles
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a 
+            href="tel:0556869009" 
+            class="bg-white text-red-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-50 transition-colors"
+          >
+            📞 05 56 86 90 09
+          </a>
+          <a 
+            href="/contact" 
+            class="bg-red-800/50 backdrop-blur-sm border border-white/30 text-white px-8 py-3 rounded-lg font-semibold hover:bg-red-800/70 transition-colors"
+          >
+            📧 Demander un devis
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

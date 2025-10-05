@@ -1,0 +1,100 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+---
+
+<Layout title="Urbanisme - Laurac-en-Vivarais" description="Informations sur l'urbanisme, permis de construire et autorisations à Laurac-en-Vivarais">
+	<Header />
+	
+	<section class="py-20 bg-gradient-to-br from-blue-50 to-indigo-50">
+		<div class="container mx-auto px-4">
+			<div class="max-w-4xl mx-auto">
+				<div class="mb-8">
+					<a href="/" class="inline-flex items-center text-blue-600 hover:text-blue-700 font-medium mb-4">
+						<svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+						</svg>
+						Retour à l'accueil
+					</a>
+					<h1 class="text-5xl font-bold text-gray-900 mb-4">Urbanisme</h1>
+					<p class="text-xl text-gray-600">Documents d'urbanisme et autorisations</p>
+				</div>
+
+				<div class="bg-white rounded-3xl shadow-xl p-8 md:p-12">
+					<div class="prose prose-lg max-w-none">
+						<h2 class="text-3xl font-bold text-gray-900 mb-6">Documents d'urbanisme</h2>
+						
+						<p class="text-gray-700 leading-relaxed mb-8">
+							Consultez les documents d'urbanisme en vigueur sur la commune de Laurac-en-Vivarais. 
+							Ces documents régissent les règles de construction et d'aménagement sur le territoire communal.
+						</p>
+
+						<div class="grid gap-6 mb-8">
+							<div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-2xl p-6 border border-blue-200">
+								<div class="flex items-start">
+									<div class="p-3 bg-blue-600 rounded-xl mr-4">
+										<svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+											<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+										</svg>
+									</div>
+									<div class="flex-1">
+										<h3 class="text-xl font-bold text-gray-900 mb-2">Plan Local d'Urbanisme (PLU)</h3>
+										<p class="text-gray-600 mb-4">Document définissant les règles d'urbanisme applicables sur la commune</p>
+										<a href="#" class="inline-flex items-center text-blue-600 hover:text-blue-700 font-semibold">
+											Consulter le PLU
+											<svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+												<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+											</svg>
+										</a>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<h2 class="text-3xl font-bold text-gray-900 mb-6 mt-12">Autorisations d'urbanisme</h2>
+						
+						<div class="grid md:grid-cols-2 gap-6">
+							<div class="border border-gray-200 rounded-2xl p-6 hover:shadow-lg transition-shadow">
+								<h3 class="text-xl font-bold text-gray-900 mb-3">Permis de construire</h3>
+								<p class="text-gray-600">Pour les constructions neuves ou les extensions importantes</p>
+							</div>
+							
+							<div class="border border-gray-200 rounded-2xl p-6 hover:shadow-lg transition-shadow">
+								<h3 class="text-xl font-bold text-gray-900 mb-3">Déclaration préalable</h3>
+								<p class="text-gray-600">Pour les travaux de faible importance</p>
+							</div>
+							
+							<div class="border border-gray-200 rounded-2xl p-6 hover:shadow-lg transition-shadow">
+								<h3 class="text-xl font-bold text-gray-900 mb-3">Certificat d'urbanisme</h3>
+								<p class="text-gray-600">Pour connaître les règles applicables à un terrain</p>
+							</div>
+							
+							<div class="border border-gray-200 rounded-2xl p-6 hover:shadow-lg transition-shadow">
+								<h3 class="text-xl font-bold text-gray-900 mb-3">Déclaration de travaux</h3>
+								<p class="text-gray-600">Pour certains aménagements extérieurs</p>
+							</div>
+						</div>
+
+						<div class="mt-8 bg-yellow-50 border border-yellow-200 rounded-2xl p-6">
+							<div class="flex items-start">
+								<svg class="w-6 h-6 text-yellow-600 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+									<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+								</svg>
+								<div>
+									<h4 class="font-bold text-gray-900 mb-2">Contact service urbanisme</h4>
+									<p class="text-gray-700">
+										Pour toute question concernant l'urbanisme, contactez la mairie au 04 75 36 83 19 
+										ou prenez rendez-vous aux horaires d'ouverture.
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<Footer />
+</Layout>
